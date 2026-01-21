@@ -1,0 +1,27 @@
+body{
+    margin: 70px 0 0 300px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 600;
+    font-size: 18px;
+    background-color: rgb(155, 199, 185);
+    
+}
+.rish_img{
+    width: 200px;
+    height:250px;
+    border: 2px black solid;
+   
+   
+}
+.card{
+   padding: 20px;
+   display: flex;
+   column-gap: 50px;
+   width: 650px;
+   background-color: #B8D8D8;
+   border: 2px solid green;
+   box-shadow: 5px 5px 15px grey;
+   border-radius: 10px;
+
+}
+
